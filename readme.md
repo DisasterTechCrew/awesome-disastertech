@@ -57,6 +57,7 @@ A selection of projects, organisations and useful tools that help humans in cris
 - [Disaster Response Pipeline](https://gitlab.com/taylorplumer/disaster-response-pipeline) - machine learning pipeline to categorize emergency messages based on the needs communicated by the sender.
 - [Balloon & Kite Mapping ](https://publiclab.org/wiki/balloon-mapping) - low-cost way to take aerial photos using a camera, attached to a balloon, on a spool of string.
 - [HazMapper](https://hazmapper.org/) - open-access natural hazard mapping
+- [Araguaney](https://www.araguaney.org/en) - free software for aid collection centers: item-level intake of in-kind donations, homogeneous boxes with QR labels, pallets and shipments with a customs-ready manifest, and a national stock dashboard. [![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.png?v=103)](https://github.com/ellerbrock/open-source-badges/)
 
 ### Hazard-specific solutions
 
